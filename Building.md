@@ -57,6 +57,11 @@ The QML frontend requires Qt5 with the development files.
 
 ```
 go get github.com/limetext/lime-qml/main/...
+```
+
+If building `qml-go` fails with `fatal error: QtCore/private/qglobal_p.h: No such file or directory` see [qml-go#6](https://github.com/limetext/qml-go/issues/6).
+
+```
 cd $GOPATH/src/github.com/limetext/lime-qml
 git submodule update --init --recursive
 ```
