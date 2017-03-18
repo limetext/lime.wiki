@@ -41,7 +41,7 @@ Lime Text is component based, but the core package that all frontends rely on is
 
 Go get the backend, making sure all dependencies are up to date.
 ```
-go get -u github.com/limetext/backend/...
+go get -v -u github.com/limetext/backend/...
 ```
 
 
@@ -49,7 +49,7 @@ go get -u github.com/limetext/backend/...
 
 Now make sure it installed correctly by running the tests.
 ```
-cd $GOPATH/src/github.com/limetext/backend
+cd ${GOPATH:-~/go}/src/github.com/limetext/backend
 make test
 ```
 
