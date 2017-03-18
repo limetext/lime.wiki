@@ -53,7 +53,7 @@ The main focus is on the [QML](https://github.com/limetext/lime-qml) frontend.
 
 ### QML
 
-The QML frontend requires Qt 5.0.X or 5.1.X with the development files.
+The QML frontend requires Qt5 with the development files.
 
 ```
 go get github.com/limetext/lime-qml/main/...
