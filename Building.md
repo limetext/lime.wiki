@@ -1,6 +1,5 @@
 We'll go through how to set up Lime for development here. If you have trouble, try the [[Troubleshooting]] page, or one of the platform specific instruction sets below.
 
-
 ### Supplemental Platform Specific Instructions
 
 The instructions here should be complete (if missing some platform specific details), and are periodically updated by the maintainers. Specific instructions exist for certain platforms, but they are frequently out of date, so use with caution.
@@ -17,7 +16,6 @@ The instructions here should be complete (if missing some platform specific deta
 - [Vagrant](https://github.com/limetext/lime/wiki/Building-on-Vagrant)
 - [Windows](https://github.com/limetext/lime/wiki/Building-on-Windows)
 
-
 ### Dependencies
 
 You will need the following installed before you start:
@@ -29,23 +27,15 @@ You will need the following installed before you start:
 
 You should also make yourself familiar with [writing code in Go](http://golang.org/doc/code.html).
 
-We also use [Glide](https://github.com/Masterminds/glide) to pin Go dependencies, but it can be considered optional (and these instructions won't use it).
-
+We also use [Glide](https://glide.sh/) to pin Go dependencies, but it can be considered optional (and these instructions won't use it).
 
 ## Backend
 
-Lime Text is component based, but the core package that all frontends rely on is the [backend](https://github.com/limetext/backend).
+The [backend](https://github.com/limetext/backend) is the core of Lime Text. All frontends rely on it.
 
-
-### Install
-
-Go get the backend, making sure all dependencies are up to date.
 ```
 go get -v -u github.com/limetext/backend/...
 ```
-
-
-### Test
 
 Now make sure it installed correctly by running the tests.
 ```
@@ -53,31 +43,23 @@ cd ${GOPATH:-~/go}/src/github.com/limetext/backend
 make test
 ```
 
-
 ## Frontends
 
-There are currently three frontends to work on. Our main focus right now is the [QML](https://github.com/limetext/lime-qml) frontend, but there is also an [HTML](https://github.com/limetext/lime-html) frontend as well as a [termbox](https://github.com/limetext/lime-termbox) frontend in development.
-
+Limetext has a
+[QML](https://github.com/limetext/lime-qml),
+an [HTML](https://github.com/limetext/lime-html) and a
+[termbox](https://github.com/limetext/lime-termbox) frontend.
+The main focus is on the [QML](https://github.com/limetext/lime-qml) frontend.
 
 ### QML
 
-To run the QML frontend, you'll also need Qt 5 installed.
+The QML frontend requires Qt 5.0.X or 5.1.X with the development files.
 
-
-#### Get the QML Frontend
-
-Go get the QML frontend.
 ```
 go get github.com/limetext/lime-qml/main/...
-```
-
-You also need to init and update all the submodules again.
-```
 cd $GOPATH/src/github.com/limetext/lime-qml
 git submodule update --init --recursive
 ```
-
-#### Building the QML Frontend
 
 To build and run:
 ```
@@ -86,26 +68,15 @@ go build
 ./main
 ```
 
-Press <kbd>Ctrl</kbd> / <kbd>Cmd</kbd> + <kbd>Q</kbd> to quit.
-
+Quit with <kbd>Ctrl</kbd> + <kbd>Q</kbd>.
 
 ### Termbox
 
-
-#### Get the Termbox Frontend
-
-Go get the termbox frontend.
 ```
 go get github.com/limetext/lime-termbox/main/...
-```
-
-You also need to init and update all the submodules again.
-```
 cd $GOPATH/src/github.com/limetext/lime-termbox
 git submodule update --init --recursive
 ```
-
-#### Building the Termbox Frontend
 
 To build and run:
 ```
@@ -114,26 +85,15 @@ go build
 ./main main.go
 ```
 
-Press <kbd>Ctrl</kbd> / <kbd>Cmd</kbd> + <kbd>Q</kbd> to quit.
-
+Quit with <kbd>Ctrl</kbd> + <kbd>Q</kbd>.
 
 ### HTML
 
-
-#### Get the HTML Frontend
-
-Go get the HTML frontend.
 ```
 go get github.com/limetext/lime-html/main/...
-```
-
-You also need to init and update all the submodules again.
-```
 cd $GOPATH/src/github.com/limetext/lime-html
 git submodule update --init --recursive
 ```
-
-#### Building the HTML Frontend
 
 To build and run:
 ```
@@ -142,4 +102,4 @@ go build
 ./main
 ```
 
-This starts a webserver listening on `localhost:8080`. Point your browser there.
+Open `localhost:8080` with your browser.
