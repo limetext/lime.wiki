@@ -11,7 +11,7 @@
 
 All the Frontends require the Backend dependencies along with the following:
 
-- `python`
+- `python35` from the AUR
 
 ### QML
 
