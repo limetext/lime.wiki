@@ -4,14 +4,14 @@ Overview: Building this library is a little tricky on CentOS due to the OS's ave
 
 `export PKG_CONFIG_PATH=/usr/share/pkgconfig/`
 
-`export GO_PATH=somewhere_on_your_system`
+`export GOPATH=somewhere_on_your_system`
 
 I used ~/.go as the go path.
 
 This is where it gets tricky. This repo relies on Python35 which is not officially yet supported in the EPL repos. Luckily, we can use the [EPLU](http://www.codeghar.com/blog/install-latest-python-on-centos-7.html) rpm sources instead. 
 
 `sudo yum install -y https://centos7.iuscommunity.org/ius-release.rpm`
-`sudo yum install python35u python35-devel`
+`sudo yum install python35u python35u-devel`
 I am probably missing a few obvious dependencies, but the rest should work fine.
 
 
