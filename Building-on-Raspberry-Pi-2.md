@@ -4,7 +4,7 @@ Lime is written with the GO language and relies on the Python Language for some 
 
 GO is a Google Language written in C, although they pretend is written in GO (you have to compile an earlier version of GO in C to be able to compile the current version of GO in GO! HA!) in any case, for Lime the old 1.4 version will suffice.
 
-###This Guide is an attempt to recompile Lime for the ARM on the Pi2 (ARM7).
+### This Guide is an attempt to recompile Lime for the ARM on the Pi2 (ARM7).
 
 >**Before you follow this guide**
 
@@ -14,7 +14,7 @@ GO is a Google Language written in C, although they pretend is written in GO (yo
 >
 >Not afraid? ok.... Well here we go. If you are new to the Pi, this is as good as any exercise in something you might be doing often.
 
-##What's on the Pi
+## What's on the Pi
 1. Raspbian OS operating system. Also known as Debian version "Wheezy" (or a derivative of DW..not sure).
 1. Python 2 and 3 (But you will need 3.4, that is why you see it installed below)
 
@@ -30,7 +30,7 @@ GO is a Google Language written in C, although they pretend is written in GO (yo
 1. A WebKit based web browser that is apparently outdated. GitHub rejects it(so you probably figured this out already or you would not be reading this, but in any case I recommend installing Chromium, if only because neither Chrome nor Firefox work yet.
 1. A Terminal (UXTerm - 100 times better than Windows' command line)
 
-##Prerequisites:
+## Prerequisites:
 - C compiler (pre-installed, but check)
 - GIT (pre-installed, but check)
 
@@ -38,13 +38,13 @@ GO is a Google Language written in C, although they pretend is written in GO (yo
 
 **Checking for Git** type ``git`` into terminal. Again, if you get a not found error, install it: ``apt-get install git``.
 
-##Steps Overview:
+## Steps Overview:
 
 - Compile and install the Go language. 
 - Compile and install Python 3.4.
 - Compile and Install Lime.
 
-##Installing GO
+## Installing GO
 ```
 cd ~/
 git clone https://go.googlesource.com/go
@@ -65,15 +65,18 @@ This is where I am. Having some issues with some missing dependencies it appears
 Lines below added by abhijithcr.
 Now create a directory 'gocode' inside the 'go' directory.
 Next, set paths in ~/.bashrc
-
+```
 $ sudo nano ~/.bashrc.
-##Scroll to the end of the file and type in the following two lines.
+```
+## Scroll to the end of the file and type in the following two lines.
+```
 export GOPATH=$HOME/go/gocode.
 export PATH=$PATH:$GOROOT/bin:$HOME/go/bin.
-##now press Control+o (writeout - for save) and then Control+x for exit.
+```
+## now press <kbd>Ctrl</kbd>+<kbd>O</kbd> (writeout - for save) and then <kbd>Ctrl</kbd>+<kbd>X</kbd> for exit.
 
-## installing oniguruma
-The next module which needs to be installed is 'oniguruma'. Use the following command lines for that.
+## Installing oniguruma
+The next module which needs to be installed is `oniguruma`. Use the following command lines for that.
 ```
 $ sudo apt-get install libonig-dev
 $ gem install oniguruma
