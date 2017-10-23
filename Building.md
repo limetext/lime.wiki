@@ -6,7 +6,7 @@ The instructions here should be complete (if missing some platform specific deta
 
 - [Arch Linux](https://github.com/limetext/lime/wiki/Building-on-Arch-Linux)
 - [CentOs 7](https://github.com/limetext/lime/wiki/Building-on-CentOS-7)
-- [Debian (Sid)](https://github.com/limetext/lime/wiki/Building-on-Debian-Sid)
+- [Debian (Stretch)](https://github.com/limetext/lime/wiki/Building-on-Debian-Stretch)
 - [Fedora 21](https://github.com/limetext/lime/wiki/Building-on-Fedora-21)
 - [macOS](https://github.com/limetext/lime/wiki/Building-on-macOS)
 - [Nix](https://github.com/limetext/lime/wiki/Building-on-Nix)
