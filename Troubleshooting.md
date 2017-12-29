@@ -18,7 +18,7 @@ Make sure you have `python3.4` installed!
 
 On Ubuntu: 
 ```
-sudo add-apt-repository ppa:fkrull/deadsnakes
+sudo add-apt-repository ppa:deadsnakes
 sudo apt-get update
 sudo apt-get install python3.4 python3.4-dev
 ```
