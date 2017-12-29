@@ -13,7 +13,7 @@ sudo add-apt-repository ppa:evarlast/golang1.4
 
 As of October 13th 2015, python 3.5 isn't on the official ubuntu repo, you can find it in this one:
 ```
-sudo add-apt-repository ppa:fkrull/deadsnakes
+sudo add-apt-repository ppa:deadsnakes
 ```
 
 and after that do:
