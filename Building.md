@@ -37,6 +37,14 @@ The [backend](https://github.com/limetext/backend) is the core of Lime Text. All
 go get -v -u github.com/limetext/backend/...
 ```
 
+---
+Note: I also had to do this: 
+```
+go get -v -u github.com/limetext/sublime
+```
+
+---
+
 Now make sure it installed correctly by running the tests.
 ```
 cd ${GOPATH:-~/go}/src/github.com/limetext/backend
