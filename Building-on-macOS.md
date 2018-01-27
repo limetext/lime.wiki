@@ -24,9 +24,7 @@ Note that (as of January 26, 2018) `brew install python3` installs Python 3.6.
 
 But https://github.com/limetext/gopy seems to require Python 3.5.
 
-This StackOverflow question shows a way to install Python 3.5:  https://apple.stackexchange.com/questions/237430/how-to-install-specific-version-of-python-on-os-x
-
-`brew install https://raw.githubusercontent.com/Homebrew/homebrew-core/ec545d45d4512ace3570782283df4ecda6bb0044/Formula/python3.rb`
+This StackOverflow question shows a way to install Python 3.5:  https://apple.stackexchange.com/questions/237430/how-to-install-specific-version-of-python-on-os-x  Via this command:  `brew install https://raw.githubusercontent.com/Homebrew/homebrew-core/ec545d45d4512ace3570782283df4ecda6bb0044/Formula/python3.rb`
 
 ---
 
