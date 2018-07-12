@@ -31,7 +31,7 @@ export GOPATH=~/golang
 export PKG_CONFIG_PATH=$GOPATH/src/github.com/limetext/rubex
 ```
 
-#GET THE BACKEND 
+# GET THE BACKEND 
 Use the go source-code controller to get the lime-backend source
 ```
 go get github.com/limetext/lime-backend/lib/...
@@ -46,20 +46,20 @@ cd $GOPATH/src/github.com/limetext/lime-backend
 git submodule update --init --recursive
 ```
 It will take a while, as it has to update all the submodules.
-###Testing
+### Testing
 Now make sure it all installed correctly by running the tests.
 ```
 go test github.com/limetext/lime-backend/lib/...
 ```
-#Getting the FRONTENDS
+# Getting the FRONTENDS
 Lime text frontends comes in three variants : 
 + QML - The QT Modelling Language
 + HTML - Browser based text editor
 + TERMBOX - Vim like terminal based text editor
 
-#QML
+# QML
 
-###Getting the QML
+### Getting the QML
 To run the QML frontend, you'll need Qt 5 installed:
 ```
 sudo apt-get install libqt5qml-graphicaleffects libqt5opengl5-dev qtbase5-private-dev qtdeclarative5-dev qtdeclarative5-controls-plugin qtdeclarative5-quicklayouts-plugin qtdeclarative5-qtquick2-plugin qtdeclarative5-dialogs-plugin qtdeclarative5-window-plugin
@@ -74,7 +74,7 @@ Similar to the backend, there is a step to update all the modules.
 cd $GOPATH/src/github.com/limetext/lime-qml
 git submodule update --init --recursive
 ```
-###Building the QML Frontend
+### Building the QML Frontend
 To build the QML Frontend,
 ```
 cd $GOPATH/src/github.com/limetext/lime-qml/main
@@ -84,9 +84,9 @@ go build
 By now there should be a lime-text window, with the file main.go open
 ![](https://raw.githubusercontent.com/aki237/lime/master/lime-qml.png)
 
-#HTML
+# HTML
 
-###Getting the HTML
+### Getting the HTML
 Go get the HTML frontend.
 ```
 go get github.com/limetext/lime-html/main/...
@@ -97,7 +97,7 @@ cd $GOPATH/src/github.com/limetext/lime-html
 git submodule update --init --recursive
 ```
 
-###Building the HTML Frontend
+### Building the HTML Frontend
 To build and run the html frontend,
 ```
 cd $GOPATH/src/github.com/limetext/lime-html/main
@@ -107,9 +107,9 @@ go build
 The port 8080 at the localhost is being listened, Point your browser to localhost:8080 : 
 ![](https://raw.githubusercontent.com/aki237/lime/master/lime-html.png)
 
-#Termbox
+# Termbox
 
-###Getting the TERMBOX
+### Getting the TERMBOX
 Go get the termbox frontend.
 ```
 go get github.com/limetext/lime-termbox/main/...
@@ -119,7 +119,7 @@ And again,
 cd $GOPATH/src/github.com/limetext/lime-termbox
 git submodule update --init --recursive
 ```
-###Building the Termbox Frontend
+### Building the Termbox Frontend
 To build and run:
 ```
 cd $GOPATH/src/github.com/limetext/lime-termbox/main
