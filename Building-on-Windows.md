@@ -15,7 +15,7 @@ Qt5 (optional)
 --------------
 * install Qt for mingw32 here: http://download.qt-project.org/official_releases/qt/5.1/5.1.1/
 * download pkg-config from http://sourceforge.net/projects/pkgconfiglite/files/ and select the latest version and extract to c:\MinGW\bin
-* download glib bin and dev version from http://www.gtk.org/download/win32.php and extract content to c:\MinGW
+* download glib bin and dev version from http://www.gtk.org/download/windows.php and extract content to c:\MinGW
 
 Go
 --
