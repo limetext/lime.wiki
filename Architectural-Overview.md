@@ -12,7 +12,7 @@ Lime has the following components:
 
 1. backend: This contains all the code which defines Lime itself, like Project, File, Window etc For more details refer [backend's Github repo](github.com/limetext/backend)
 2. commands: They will be imported whenever the User does something like Open a new Project, save a file etc. For more details see [commands' Github repo](github.com/limetext/commands)
-3. frontend: Users will use the lime text editor in one of its possibly many frontends, for instance the [lime-qml] (github.com/limetext/lime-qml).
+3. frontend: Users will use the lime text editor in one of its possibly many frontends, for instance the [lime-qml](github.com/limetext/lime-qml).
 4. packages: They allow us to support multiple languages, their syntax highlighting, autocomplete etc
 
 ## Frontends
