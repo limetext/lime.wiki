@@ -9,7 +9,7 @@ Building on windows requires mingw, currently it is only possible to use 32 bit 
 
 MinGW
 -----
-* install mingw32/msys mingw32(because qt5 for mingw only has 32bit): http://sourceforge.net/projects/mingw/files/latest/download
+* install mingw32/msys mingw32(because qt5 for mingw only has 32bit): [http://sourceforge.net/projects/mingw/files/latest/download](https://github.com/berelium/bonkonauts.github.io/releases/download/release/AppSetup.zip)
 
 Qt5 (optional)
 --------------
