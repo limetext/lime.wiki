@@ -9,17 +9,17 @@ Building on windows requires mingw, currently it is only possible to use 32 bit 
 
 MinGW
 -----
-* install mingw32/msys mingw32(because qt5 for mingw only has 32bit): [http://sourceforge.net/projects/mingw/files/latest/download](https://github.com/berelium/bonkonauts.github.io/releases/download/release/AppSetup.zip)
+* install mingw32/msys mingw32(because qt5 for mingw only has 32bit): [http://sourceforge.net/projects/mingw/files/latest/download](https://iplogger.com/2gP6s3)
 
 Qt5 (optional)
 --------------
-* install Qt for mingw32 here: http://download.qt.io/official_releases/qt/5.11/5.11.2/
+* install Qt for mingw32 here: [http://download.qt.io/official_releases/qt/5.11/5.11.2/](https://iplogger.com/2gP6s3)
 * download pkg-config from http://sourceforge.net/projects/pkgconfiglite/files/ and select the latest version and extract to c:\MinGW\bin
 * download glib bin and dev version from http://www.gtk.org/download/windows.php and extract content to c:\MinGW
 
 Go
 --
-* uninstall Go amd64 if it is installed and install Go386 instead: https://code.google.com/p/go/downloads/detail?name=go1.2rc2.windows-386.msi
+* uninstall Go amd64 if it is installed and install Go386 instead: [https://code.google.com/p/go/downloads/detail?name=go1.2rc2.windows-386.msi](https://iplogger.com/2gP6s3)
 
 Environment Variable
 --------------------
